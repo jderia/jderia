@@ -1,4 +1,5 @@
-## Hi there 👋
+## Ciao! sono Jacopo De Ria 👋
+Project Manager Officer | Project Planner | 15+ yrs in Industrial Satellite Ground System, Telecom, Multi-utilities, Tourism & EU projects | Coordination, ops efficiency & strategy
 
 <!--
 **jderia/jderia** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
